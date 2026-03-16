@@ -1,0 +1,25 @@
+{
+  "api_keys": {
+    "antiplagiat": "ANTIPLAGIAT_API_KEY",
+    "textru": "TEXTRU_API_KEY",
+    "advego_or_etxt": "ADVEGO_OR_ETXT_API_KEY",
+    "copyleaks": "COPYLEAKS_API_KEY",
+    "turnitin": "TURNITIN_INTEGRATOR_KEY",
+    "originality": "ORIGINALITY_API_KEY",
+    "winston": "WINSTON_API_KEY",
+    "gptzero": "GPTZERO_API_KEY",
+    "sapling_or_hive": "SAPLING_OR_HIVE_API_KEY",
+    "contentatscale": "CONTENTATSCALE_API_KEY"
+  },
+  "email": {
+    "smtp_host": "smtp.example.com",
+    "smtp_port": 587,
+    "username": "user@example.com",
+    "password": "APP_PASSWORD"
+  },
+  "timeouts": {
+    "connect": 20,
+    "read": 120,
+    "retry_total": 2
+  }
+}
